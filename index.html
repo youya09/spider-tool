@@ -1,1 +1,99 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#090909"><title>SPIDER TOOL // Mission Control</title><link rel="stylesheet" href="styles.css"></head><body><header class="top"><b>✳ SPIDER <span>TOOL</span></b><small>DEFENSIVE CYBER OPERATIONS</small><i id="status">LOCAL DEMO MODE · AI NOT CONNECTED</i></header><main><p class="eyebrow">SECURE SYSTEMS • AUTHORIZED USE ONLY</p><h1>MISSION CONTROL</h1><p>Your AI-assisted defensive cybersecurity desk.</p><section class="brief"><b>OPERATIONAL BRIEFING</b><p>This free static edition provides built-in guidance only. It does not scan networks, access cameras, test passwords, or change device settings.</p></section><div class="layout"><aside><h3>QUICK OPERATIONS</h3><button data-topic="wifi">01 · WI-FI DEFENSE</button><button data-topic="camera">02 · CAMERA PRIVACY</button><button data-topic="training">03 · TRAINING PLAN</button><button data-topic="incident">04 · INCIDENT RESPONSE</button><p class="note">AUTHORIZED SYSTEMS ONLY</p></aside><section class="panel"><h3>SPIDER AI // FIELD ASSISTANT</h3><div id="chat" aria-live="polite"><p class="bot">Command channel ready. Choose a quick operation or type a defensive cybersecurity question.</p></div><form id="form"><textarea id="msg" rows="2" placeholder="ENTER YOUR REQUEST..." required></textarea><button type="submit">TRANSMIT ➤</button></form><small>LOCAL GUIDE · NO LIVE AI CONNECTION</small></section></div></main><script src="app.js"></script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090909">
+  <title>SPIDER TOOL</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="spider-mark">✦</span><div><strong>SPIDER TOOL</strong><small>PERSONAL CYBER DEFENCE CONSOLE</small></div></div>
+    <span class="status"><i></i> OFFLINE MODE</span>
+  </header>
+  <main>
+    <section class="hero">
+      <p class="eyebrow">WELCOME BACK, OPERATOR</p>
+      <h1>STAY ALERT.<br><em>STAY SECURE.</em></h1>
+      <p class="muted">A free, offline-friendly toolkit for learning and protecting devices and accounts you own or are authorised to manage.</p>
+    </section>
+
+    <section class="stats">
+      <div class="stat"><span>MODE</span><b>LOCAL</b></div>
+      <div class="stat"><span>PRICE</span><b>€0</b></div>
+      <div class="stat"><span>DATA SENT</span><b>NONE</b></div>
+    </section>
+
+    <section class="section">
+      <div class="section-head"><div><p class="eyebrow">COMMAND DECK</p><h2>TOOLS</h2></div><span class="tag">SELECT A MODULE</span></div>
+      <div class="tool-grid">
+        <button class="tool-card active" data-panel="assistant"><span class="tool-icon">⌘</span><b>SPIDER ASSISTANT</b><small>Ask for safe cyber guidance</small></button>
+        <button class="tool-card" data-panel="password"><span class="tool-icon">▣</span><b>PASSWORD CHECK</b><small>Estimate strength locally</small></button>
+        <button class="tool-card" data-panel="device"><span class="tool-icon">▤</span><b>DEVICE CHECKLIST</b><small>Secure your own devices</small></button>
+        <button class="tool-card" data-panel="incident"><span class="tool-icon">⚑</span><b>INCIDENT NOTES</b><small>Prepare a security report</small></button>
+        <button class="tool-card" data-panel="learn"><span class="tool-icon">⌁</span><b>TRAINING</b><small>Learn core cyber concepts</small></button>
+      </div>
+    </section>
+
+    <section class="panel" id="assistant">
+      <div class="panel-title"><div><p class="eyebrow">MODULE 01</p><h2>SPIDER ASSISTANT</h2></div><span class="live-dot">LOCAL</span></div>
+      <div class="chat-log" id="chatLog" aria-live="polite"><div class="message spider"><b>SPIDER</b><p>System ready. Ask me about account security, phishing, privacy, backups, or learning cybersecurity safely.</p></div></div>
+      <form id="chatForm" class="input-row"><input id="chatInput" autocomplete="off" placeholder="Type a question..." aria-label="Message Spider"><button> SEND ↗ </button></form>
+      <p class="hint">This demo uses built-in answers. It is not connected to an online AI model.</p>
+    </section>
+
+    <section class="panel hidden" id="password">
+      <div class="panel-title"><div><p class="eyebrow">MODULE 02</p><h2>PASSWORD CHECK</h2></div><span class="live-dot">ON DEVICE</span></div>
+      <p class="muted">Type a sample password to estimate its strength. For privacy, do not enter a password you currently use.</p>
+      <label class="field-label" for="pwInput">SAMPLE PASSWORD</label>
+      <input id="pwInput" class="wide-input" type="password" placeholder="Enter a made-up sample">
+      <div class="meter"><div id="pwMeter"></div></div>
+      <p id="pwResult" class="result">Waiting for sample…</p>
+      <ul class="tips"><li>Use a unique password for every account.</li><li>Prefer a long passphrase or password-manager-generated password.</li><li>Turn on multi-factor authentication.</li></ul>
+    </section>
+
+    <section class="panel hidden" id="device">
+      <div class="panel-title"><div><p class="eyebrow">MODULE 03</p><h2>DEVICE CHECKLIST</h2></div><span class="live-dot">LOCAL</span></div>
+      <p class="muted">Tick off protections on a device you own or are authorised to manage.</p>
+      <div class="checklist" id="deviceChecks">
+        <label><input type="checkbox"> Operating system and apps are up to date</label>
+        <label><input type="checkbox"> Screen lock and a strong passcode are enabled</label>
+        <label><input type="checkbox"> Find-my-device / recovery options are configured</label>
+        <label><input type="checkbox"> Important files have a recent backup</label>
+        <label><input type="checkbox"> App permissions have been reviewed</label>
+        <label><input type="checkbox"> Multi-factor authentication is enabled on key accounts</label>
+        <label><input type="checkbox"> Unknown apps and configuration profiles have been reviewed</label>
+      </div>
+      <p class="result" id="checkProgress">0 of 7 checks complete</p>
+    </section>
+
+    <section class="panel hidden" id="incident">
+      <div class="panel-title"><div><p class="eyebrow">MODULE 04</p><h2>INCIDENT NOTES</h2></div><span class="live-dot">LOCAL</span></div>
+      <p class="muted">Record what happened on your own account or device. Avoid including passwords, access tokens, or other secrets.</p>
+      <label class="field-label">WHAT HAPPENED?</label><textarea id="incidentWhat" rows="3" placeholder="Describe the event factually…"></textarea>
+      <label class="field-label">WHEN DID YOU NOTICE IT?</label><input id="incidentWhen" class="wide-input" placeholder="Date and approximate time">
+      <label class="field-label">WHAT DID YOU DO?</label><textarea id="incidentAction" rows="3" placeholder="For example: changed password, signed out other sessions…"></textarea>
+      <button class="secondary-btn" id="makeReport">CREATE REPORT TEXT</button>
+      <textarea id="reportOutput" rows="6" readonly placeholder="Your report will appear here…"></textarea>
+      <button class="secondary-btn" id="copyReport">COPY REPORT</button>
+    </section>
+
+    <section class="panel hidden" id="learn">
+      <div class="panel-title"><div><p class="eyebrow">MODULE 05</p><h2>TRAINING</h2></div><span class="live-dot">BASIC LEVEL</span></div>
+      <div class="lesson"><b>01 / PHISHING</b><p>Be cautious with unexpected links, urgent payment demands, and requests for passwords or verification codes. Visit the service by typing its known address yourself.</p></div>
+      <div class="lesson"><b>02 / MULTI-FACTOR AUTHENTICATION</b><p>MFA adds a second proof of identity. An authenticator app or security key is generally safer than relying only on SMS.</p></div>
+      <div class="lesson"><b>03 / UPDATES & BACKUPS</b><p>Install updates from official settings or app stores. Keep a separate backup of important data and occasionally check that it can be restored.</p></div>
+      <div class="lesson"><b>04 / AUTHORISED TESTING</b><p>Only test systems you own or have explicit permission to assess. Practise technical skills in purpose-built training labs.</p></div>
+      <div class="quiz">
+        <b>QUICK CHECK</b><p>Someone messages you asking for your one-time login code. What should you do?</p>
+        <button class="quiz-option" data-correct="false">Send it if they say they are support</button>
+        <button class="quiz-option" data-correct="true">Never share it; contact the service through its official app/site</button>
+        <p id="quizResult" class="result"></p>
+      </div>
+    </section>
+    <footer><span>SPIDER TOOL // FREE EDITION</span><span>BUILT FOR DEFENCE & LEARNING</span></footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

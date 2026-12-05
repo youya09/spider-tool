@@ -1,4 +1,14 @@
-# SPIDER TOOL — GitHub Pages edition
-Upload index.html, styles.css, app.js, and README.md to the root of your public repository. Then open Settings → Pages, choose Deploy from a branch, select `main` and `/ (root)`, and Save.
+# SPIDER TOOL — Free Edition
 
-This static edition contains local defensive guides. It is not connected to a live AI model. GitHub Pages cannot run the Node.js backend. Never put API keys in this public repository. No network scanning, camera access, password testing, or device control is provided.
+A static GitHub Pages cybersecurity learning and defensive checklist demo.
+
+## Publish / update on GitHub Pages
+1. Open your `spider-tool` repository.
+2. Upload `index.html`, `styles.css`, and `app.js` to the repository root.
+3. Choose to replace existing files and commit the changes.
+4. Open your GitHub Pages URL and refresh it.
+
+## Important limits
+This is an offline-friendly static demo. The assistant uses built-in responses; it is not connected to a live AI model. It does not scan networks, access cameras, test passwords against accounts, or control devices. Only assess systems you own or have explicit permission to manage.
+
+The password checker runs in your browser. Use a made-up sample, never a password you currently use.
