@@ -1,14 +1,7 @@
-# SPIDER TOOL — Free Edition
+# SPIDER TOOL — Subscription Preview
 
-A static GitHub Pages cybersecurity learning and defensive checklist demo.
+Static GitHub Pages preview with a proposed pricing page. Payment buttons are intentionally disabled; no subscriptions or payments are active.
 
-## Publish / update on GitHub Pages
-1. Open your `spider-tool` repository.
-2. Upload `index.html`, `styles.css`, and `app.js` to the repository root.
-3. Choose to replace existing files and commit the changes.
-4. Open your GitHub Pages URL and refresh it.
+Upload all four files to the root of your GitHub repository to update the site. Before accepting customers, build a secure backend, payment integration, account access controls, privacy/terms pages, and usage limits. Keep API keys on the server only.
 
-## Important limits
-This is an offline-friendly static demo. The assistant uses built-in responses; it is not connected to a live AI model. It does not scan networks, access cameras, test passwords against accounts, or control devices. Only assess systems you own or have explicit permission to manage.
-
-The password checker runs in your browser. Use a made-up sample, never a password you currently use.
+The assistant remains an offline demo with built-in responses, not a live AI model.
